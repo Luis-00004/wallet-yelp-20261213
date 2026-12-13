@@ -20,6 +20,9 @@ IMPULSE = "and sneaks in 2 a.m. impulse buys unvetted."
 
 LINE = " ".join((STAR_RATING, VOICE, EVICTION, SQUATTER, IMPULSE))
 
+# Kit gate: the entry must be a single line of 1-199 characters.
+MAX_CHARS = 199
+
 DEFAULT_OUTPUT = Path("/output/entry.txt")
 
 
@@ -27,6 +30,12 @@ def main(argv: list[str]) -> int:
     if len(argv) > 2:
         print(f"Usage: {argv[0]} [output_path]", file=sys.stderr)
         return 2
+    if not 1 <= len(LINE) <= MAX_CHARS:
+        print(
+            f"Entry line is {len(LINE)} chars; kit gate requires 1-{MAX_CHARS}.",
+            file=sys.stderr,
+        )
+        return 1
     output = Path(argv[1]) if len(argv) == 2 else DEFAULT_OUTPUT
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(LINE, encoding="utf-8")
