@@ -6,7 +6,7 @@
 
 > ★☆☆☆☆ I'm the wallet, he's the tenant from hell: evicted my last $5 for parking, lets a gym subscription squat rent-free since spring, and sneaks in 2 a.m. impulse buys unvetted.
 
-Entry for the make.fun bounty [Your Wallet's One-Line Yelp Review of Your Spending](https://make.fun/c/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd): the wallet as a landlord evicting its last coin to pay for parking, while a forgotten gym subscription squats rent-free and 2 a.m. impulse buys sneak in unvetted.
+Entry for the make.fun bounty [Your Wallet's One-Line Yelp Review of Your Spending](https://make.fun/c/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd) ([bounty page](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)): the wallet as a landlord evicting its last coin to pay for parking, while a forgotten gym subscription squats rent-free and 2 a.m. impulse buys sneak in unvetted.
 
 ## Run
 
